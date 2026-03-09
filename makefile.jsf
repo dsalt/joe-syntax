@@ -44,6 +44,21 @@
 	*		idle		noeat
 	":"		target_other	noeat recolormark strings
 	".PHONY"	target_phony
+	".SUFFIXES"	target_phony
+	".DEFAULT"	target_phony
+	".PRECIOUS"	target_phony
+	".INTERMEDIATE"	target_phony
+	".NOTINTERMEDIATE"	target_phony
+	".SECONDARY"	target_phony
+	".SECONDEXPANSION"	target_phony
+	".DELETE_ON_ERROR"	target_phony
+	".IGNORE"	target_phony
+	".LOW_RESOLUTION_TIME"	target_phony
+	".SILENT"	target_phony
+	".EXPORT_ALL_VARIABLES"	target_phony
+	".NOTPARALLEL"	target_phony
+	".ONESHELL"	target_phony
+	".POSIX"	target_phony
 done
 	"a-zA-Z0-9._/-"	maybe_target
 
